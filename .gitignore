@@ -1,0 +1,18 @@
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Java / Maven
+backend/target/
+*.class
+*.jar
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
